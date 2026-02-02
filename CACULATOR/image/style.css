@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #ede9fe, #ddd6fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Calculator container */
+.container {
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    border: 2px solid #7c3aed;          /* violet border */
+    background-color: #faf5ff;          /* soft white-violet */
+}
+
+/* Title */
+h2 {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #4c1d95;                     /* dark violet */
+}
+
+/* Main display */
+.display {
+    width: 75%;
+    padding: 15px;
+    font-size: 28px;
+    border: 2px solid #a78bfa;
+    margin-bottom: 15px;
+    margin-right: 5px;
+    border-radius: 5px;
+    text-align: right;
+    box-sizing: border-box;
+    font-weight: bold;
+    display: inline-block;
+    vertical-align: middle;
+    background: #ffffff;
+    color: #4c1d95;
+}
+
+/* Small operator display */
+.display1 {
+    width: 20%;
+    padding: 15px;
+    font-size: 28px;
+    border: 2px solid #7c3aed;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    text-align: right;
+    box-sizing: border-box;
+    font-weight: bold;
+    display: inline-block;
+    vertical-align: middle;
+    background: #ede9fe;
+    color: #6d28d9;
+}
+
+/* Buttons layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Buttons */
+button {
+    padding: 15px;
+    font-size: 16px;
+    border: 2px solid #7c3aed;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    background: #ffffff;
+    color: #4c1d95;
+}
+
+/* Hover */
+button:hover {
+    background: #ede9fe;
+}
+
+/* Active */
+button:active {
+    background: #ddd6fe;
+}
