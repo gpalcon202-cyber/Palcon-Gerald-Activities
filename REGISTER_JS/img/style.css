@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Minecraftia", Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0c0c0c, #383939);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Register Card */
+.register-box {
+    width: 360px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+h2 { 
+    
+    font-size: 40px; 
+    color: #ffffff;
+    margin: 25px;
+}
+/* Input box */
+.input-box {
+    margin-bottom: 15px;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 2px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus */
+.input-box input:focus {
+    border-color: #e3eaeb;
+    box-shadow: 0 0 5px rgba(163, 170, 171, 0.5);
+}
+
+button {
+    width: 15%;
+    padding: 4px;              /* reduced height */
+    margin-top: 6px;
+    font-size: 14px;            /* smaller text */
+    font-weight: 600;
+    background: #e1eaed;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.25s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Hover */
+button:hover {
+    background: #e8edef;
+}
